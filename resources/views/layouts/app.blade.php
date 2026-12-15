@@ -201,8 +201,12 @@
                 @endif
             </div>
 
-            <!-- Right: Notifications & User Profile -->
+            <!-- Right: Assistant, Notifications & User Profile -->
             <div class="flex items-center gap-3 sm:gap-4">
+                @if ($currentCompany && config('docpilot.assistant.enabled', true))
+                    <livewire:app.assistant-drawer />
+                @endif
+
                 <!-- Notifications Bell with Alpine Dropdown -->
                 @php
                     // DatabaseNotification utilise BelongsToCompany : uniquement l'entreprise courante

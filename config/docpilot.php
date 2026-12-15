@@ -60,4 +60,10 @@ return [
         'business' => ['label' => 'Business', 'price_cents' => 2990, 'max_users' => 15, 'max_subcontractors' => 100],
     ],
 
+    'assistant' => [
+        'enabled' => (bool) env('DOCPILOT_ASSISTANT_ENABLED', true),
+        // 'auto' utilise le LLM configuré si une clé est présente, sinon le moteur local déterministe.
+        'driver' => env('DOCPILOT_ASSISTANT_DRIVER', 'auto'),
+    ],
+
 ];

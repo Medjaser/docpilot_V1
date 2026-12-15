@@ -35,4 +35,12 @@ return [
         ],
     ],
 
+    'assistant_llm' => [
+        'provider' => env('ASSISTANT_LLM_PROVIDER', 'mistral'),
+        'api_key' => env('ASSISTANT_LLM_API_KEY'),
+        'base_url' => env('ASSISTANT_LLM_BASE_URL'),
+        'model' => env('ASSISTANT_LLM_MODEL'),
+        'timeout' => (int) env('ASSISTANT_LLM_TIMEOUT', 15),
+    ],
+
 ];
